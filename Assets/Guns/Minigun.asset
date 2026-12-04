@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eea201b09db581e458f6653f8c078052, type: 3}
+  m_Name: Minigun
+  m_EditorClassIdentifier: Assembly-CSharp::Weapon
+  Name: Minigun
+  damage: 9
+  range: 90
+  MaxAmmo: 120
+  reloadtime: 0
+  Firerate: 0.06
+  Mass: 0
+  needsCocking: 0
+  weaponType: 0
+  pushbackForce: 4.5
+  recoilX: -1.2
+  recoilY: 1.5
+  recoilZ: 2
+  snappines: 6
+  returnspeed: 0.6
+  aimspeed: 0.3
+  AimPosition: {x: 0.94, y: -1.47, z: 3.24}
+  model: {fileID: 947543677436119175, guid: 9697479a177f78c44924a29558593e7c, type: 3}
+  optimaposition: {x: 0.94, y: -1.47, z: 2.45}
+  localBarellpos: {x: 3.113, y: 1.593, z: 7.239}
+  animController: {fileID: 9100000, guid: 6dd76120ae357a34995aae337fc647b8, type: 2}
+  VrecoilX: -1.8000001
+  VrecoilY: 1.5
+  VrecoilZ: 3
+  kickbackF: 2
+  kickbackSnap: 2
+  Vsnappines: 6
+  Vreturnspeed: 0.9
+  Flash: {fileID: 1743301284569550, guid: ad2ab49d0a2a17148bd51c93d977bdbc, type: 3}
+  ShootClip: {fileID: 8300000, guid: 7c1561fb0a2925645bcb1ddb80aa74d4, type: 3}
+  ReloadClip: {fileID: 0}
+  gun_Icon: {fileID: 0}

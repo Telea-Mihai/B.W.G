@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 072382562cebbcb4888403140e7ba3e6, type: 3}
+  m_Name: LoadingTips
+  m_EditorClassIdentifier: Assembly-CSharp::LoadingTips
+  tips:
+  - Sliding provides a small speed boost.
+  - Chain shots together for bigger distance.
+  - Be quick!
+  - The Teddy is waiting.
+  - Slide before long jumps to cover a bigger distance.
+  - Enemies can't hit you when you're moving.
+  images:
+  - {fileID: -3090623821715410359, guid: e9b557d4fb9bea84d84aac49865a87ad, type: 3}
+  - {fileID: -412753432727613623, guid: 3b56d1bd959db8a4cb1f3a5683a8fe03, type: 3}
+  - {fileID: -3574092327552517165, guid: e41bc49c24bd84547a7cfa608f8fddaf, type: 3}
+  - {fileID: -4672852372013094235, guid: 296136696a5c49242bb9e9acd658cd91, type: 3}
+  - {fileID: -2406309039790500459, guid: 221c4a5934273794cae0feee398e75f5, type: 3}
+  - {fileID: -2850441279422147512, guid: 8264903470cf3df44b2c45560a12a4ba, type: 3}
+  - {fileID: 2575744097393848806, guid: 48d36c4f71410b245b1a9617bb5045f6, type: 3}
+  - {fileID: -5036043359432874883, guid: f24cfcd425e8f9e4ebf77fb39ec33582, type: 3}
+  - {fileID: 9010483990168109017, guid: 271883c74fec3dd42a18161be4136ccb, type: 3}
